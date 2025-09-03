@@ -1,0 +1,59 @@
+# Ignore everything by default
+*
+
+# But don't ignore these files
+!app.py
+!.gitignore
+!README.md
+
+# Ignore common Python files
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore media files
+media/
+output/
+backup/
+*.mp4
+*.mp3
+*.wav
+*.aac
+*.m4a
+*.mov
+*.mkv
+*.avi
+
+# Ignore temporary files
+temp/
+tmp/
+*.tmp
+*.temp
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore environment files
+.env
+.venv
+venv/
+env/
